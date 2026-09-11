@@ -47,4 +47,6 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          # action 默认装 wrangler 3.90，读不了 wrangler.jsonc（3.91 起支持）
+          wranglerVersion: 4
           command: deploy
