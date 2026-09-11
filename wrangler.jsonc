@@ -1,0 +1,15 @@
+// Cloudflare Workers 静态站点配置
+// 部署命令：npx wrangler deploy（上传 ./public 作为静态资产，无 Worker 脚本）
+// 文档：https://developers.cloudflare.com/workers/static-assets/
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "h3saki-blog",
+  "compatibility_date": "2026-09-01",
+  "assets": {
+    "directory": "./public",
+    // Hugo 生成 /posts/xxx/ 形式的目录 URL，保持尾部斜杠行为
+    "html_handling": "auto-trailing-slash",
+    // 404 时返回 Hugo 生成的 /404.html
+    "not_found_handling": "404-page"
+  }
+}
