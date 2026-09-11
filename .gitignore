@@ -33,3 +33,4 @@ public
 
 # debug file
 _site
+__pycache__/
