@@ -86,7 +86,7 @@ params:
 
   # 编辑链接
   editPost:
-    URL: "https://github.com/jmc0x68/h3saki_blog/content"
+    URL: "https://github.com/h3-saki/h3saki_blog/edit/master/content"
     Text: "Suggest Changes"
     appendFilePath: true
 
